@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최신 과학 논문 브리핑 | 2026년 가을</title>
+<meta name="description" content="2026년 10~11월에 발표된 우주, 양자, 유전자 편집 분야 논문 3편을 쉽게 설명합니다.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="#top"><i class="fa-solid fa-flask"></i> 과학 논문 브리핑</a>
+  <div class="links">
+    <a href="#space"><i class="fa-solid fa-satellite"></i><span>우주</span></a>
+    <a href="#quantum"><i class="fa-solid fa-atom"></i><span>양자</span></a>
+    <a href="#gene"><i class="fa-solid fa-dna"></i><span>유전자</span></a>
+    <a href="#refs"><i class="fa-solid fa-book"></i><span>참고문헌</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow"><i class="fa-regular fa-calendar"></i> 2026년 10월 ~ 11월 발표</p>
+    <h1>최신 과학 연구,<br>논문으로 쉽게 읽기</h1>
+    <p class="lead">Nature와 Nature Physics에 실린 논문 3편을 골라, 무엇이 문제였고 어떻게 풀었는지 정리했습니다.</p>
+    <a class="btn" href="#space"><i class="fa-solid fa-arrow-down"></i> 읽기 시작</a>
+  </div>
+  <small class="credit">이미지: 제임스 웹 우주망원경 상상도, ESA (C. Carreau), CC BY 4.0</small>
+</header>
+
+<main class="wrap">
+
+  <article class="paper space" id="space">
+    <p class="tag"><i class="fa-solid fa-satellite"></i> 우주 · 외계행성</p>
+    <h2>별빛을 더 정확히 지워 외계행성을 찾다</h2>
+    <p class="meta"><i class="fa-regular fa-file-lines"></i> Ferrer-Chavez 외, <em>Nature</em>, 2026년 11월 4일</p>
+    <figure>
+      <img src="images/webb.jpg" alt="우주 공간에 떠 있는 제임스 웹 우주망원경 상상도">
+      <figcaption>제임스 웹 우주망원경(JWST) 상상도. ESA (C. Carreau), <a href="https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_(artist%27s_impression)_(jwst_poster01).jpg">Wikimedia Commons</a>, CC BY 4.0</figcaption>
+    </figure>
+    <div class="cards">
+      <section><i class="fa-solid fa-circle-question"></i><h3>문제</h3><p>행성은 별보다 훨씬 어두워 별빛을 지워야 보입니다. 기존 방식은 참조 영상을 쓰는데, 참조 관측과 과학 관측 사이에 망원경 상태가 조금씩 달라지는 것이 한계였습니다.</p></section>
+      <section><i class="fa-solid fa-gears"></i><h3>방법</h3><p>유연한 물리 모델로 별빛을 계산해 기기의 불안정성까지 보정합니다. 자동 미분(autodiff)으로 수백만 개의 모델 매개변수를 최적화합니다.</p></section>
+      <section><i class="fa-solid fa-chart-line"></i><h3>결과</h3><p>JWST NIRCam 코로나그래프 관측에서 표준 기법보다 <strong>2~15배</strong> 높은 감도를 얻었고, 행성 51 Eridani b를 4.3 μm 파장에서 처음 검출했습니다.</p></section>
+    </div>
+    <p class="note"><i class="fa-solid fa-lightbulb"></i> <span><strong>의미</strong> 저자들은 낸시 그레이스 로먼 우주망원경과 Habitable Worlds Observatory 같은 미래 관측소에도 확장할 수 있다고 설명합니다.</span></p>
+    <a class="doi" href="https://doi.org/10.1038/s41586-026-11213-z" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> 원문 보기</a>
+  </article>
+
+  <article class="paper quantum" id="quantum">
+    <p class="tag"><i class="fa-solid fa-atom"></i> 양자 컴퓨팅</p>
+    <h2>측정 없이 스스로 오류를 고치는 큐비트</h2>
+    <p class="meta"><i class="fa-regular fa-file-lines"></i> Li 외, <em>Nature Physics</em>, 2026년 10월 23일</p>
+    <figure>
+      <svg viewBox="0 0 800 300" role="img" aria-label="논리 큐비트 이온의 오류가 운동 모드를 거쳐 보조 이온의 냉각으로 빠져나가는 개념도">
+        <rect width="800" height="300" fill="#101a3a"/>
+        <g fill="none" stroke="#7dd3fc" stroke-width="3">
+          <circle cx="140" cy="130" r="58"/><circle cx="660" cy="130" r="58"/>
+          <path d="M215 130 q25 -40 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t25 -10"/>
+          <path d="M565 108 l22 12 -24 10"/>
+          <path d="M660 195 v45 m-10 -12 10 14 10 -14"/>
+        </g>
+        <circle cx="140" cy="130" r="30" fill="#a78bfa"/><circle cx="660" cy="130" r="30" fill="#34d399"/>
+        <g fill="#e2e8f0" font-size="19" text-anchor="middle" font-family="sans-serif">
+          <text x="140" y="222">논리 큐비트 이온</text><text x="140" y="248">(여러 스핀 상태에 저장)</text>
+          <text x="400" y="80">운동 모드로 오류 엔트로피 이동</text>
+          <text x="660" y="45">보조 이온</text><text x="660" y="272">공감 냉각으로 방출</text>
+        </g>
+      </svg>
+      <figcaption>논문 초록을 바탕으로 이 페이지에서 직접 그린 개념도입니다. 실제 실험 장치의 모습이 아닙니다.</figcaption>
+    </figure>
+    <div class="cards">
+      <section><i class="fa-solid fa-circle-question"></i><h3>문제</h3><p>일반적인 양자 오류 정정은 반복 측정, 실시간 피드백 또는 사후 선별, 여러 개의 물리 큐비트가 필요해 구현이 복잡합니다.</p></section>
+      <section><i class="fa-solid fa-gears"></i><h3>방법</h3><p>포획 이온 하나의 여러 내부 스핀 상태에 논리 큐비트를 담았습니다. 오류가 만든 엔트로피는 운동 모드로 옮긴 뒤 보조 이온의 냉각으로 버립니다.</p></section>
+      <section><i class="fa-solid fa-chart-line"></i><h3>결과</h3><p>측정과 피드백 없이 큐비트 수명의 <strong>손익분기점</strong>을 넘었습니다. 일반 실험실 환경과 저주파 자기 잡음을 넣은 조건 모두에서 수명 연장이 관찰됐습니다.</p></section>
+    </div>
+    <p class="note"><i class="fa-solid fa-lightbulb"></i> <span><strong>용어</strong> 손익분기점을 넘었다는 것은 오류 정정으로 얻는 이득이 정정 과정에서 생기는 손해보다 커졌다는 뜻입니다.</span></p>
+    <a class="doi" href="https://doi.org/10.1038/s41567-026-03486-y" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> 원문 보기</a>
+  </article>
+
+  <article class="paper gene" id="gene">
+    <p class="tag"><i class="fa-solid fa-dna"></i> 유전자 편집 · 의학</p>
+    <h2>한 번의 치료로 지질 수치를 낮추는 염기 편집</h2>
+    <p class="meta"><i class="fa-regular fa-file-lines"></i> Mizoguchi 외, <em>Nature</em>, 2026년 11월 6일</p>
+    <figure>
+      <img src="images/crispr.jpg" alt="CRISPR-Cas9 단백질이 DNA 가닥에 결합한 모습의 일러스트">
+      <figcaption>CRISPR-Cas9 일러스트(참고용이며, 논문의 염기 편집기 그림이 아닙니다). Ernesto del Aguila III, NHGRI/NIH, <a href="https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_(41124064215).jpg">Wikimedia Commons</a>, 퍼블릭 도메인</figcaption>
+    </figure>
+    <div class="cards">
+      <section><i class="fa-solid fa-circle-question"></i><h3>문제</h3><p>LDL 콜레스테롤과 중성지방은 동맥경화성 심혈관질환의 주요 위험 요인이지만, 약이 있어도 많은 환자가 목표 수치에 도달하지 못합니다.</p></section>
+      <section><i class="fa-solid fa-gears"></i><h3>방법</h3><p>아데닌 염기 편집기 mRNA와 가이드 RNA를 지질 나노입자에 담아 주입해, 간에서 ANGPTL3 유전자를 선택적으로 비활성화합니다.</p></section>
+      <section><i class="fa-solid fa-chart-line"></i><h3>결과</h3><p>비인간 영장류에서 ANGPTL3 단백질이 평균 90% 넘게 줄었고, 1회 투여 효과가 <strong>3년</strong>까지 확인됐습니다.</p></section>
+    </div>
+    <div class="bars" aria-label="동물 모델에서의 감소율">
+      <h3><i class="fa-solid fa-arrow-trend-down"></i> 동물 모델에서의 감소율</h3>
+      <div class="bar"><span>ANGPTL3 단백질 (영장류)</span><div><b style="width:90%"></b></div><em>90% 초과</em></div>
+      <div class="bar"><span>LDL 콜레스테롤 (생쥐·영장류)</span><div><b style="width:40%"></b><u style="width:10%"></u></div><em>약 40~50%</em></div>
+      <div class="bar"><span>중성지방 (생쥐·영장류)</span><div><b style="width:50%"></b><u style="width:20%"></u></div><em>약 50~70%</em></div>
+    </div>
+    <p class="note warn"><i class="fa-solid fa-triangle-exclamation"></i> <span><strong>주의</strong> 위 수치는 세포·동물 실험 결과입니다. 사람 대상 첫 임상시험은 진행 중이므로, 사람에게서의 안전성과 효과는 아직 이 결과로 판단할 수 없습니다.</span></p>
+    <a class="doi" href="https://doi.org/10.1038/s41586-026-11233-9" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> 원문 보기</a>
+  </article>
+
+  <section class="refs" id="refs">
+    <h2><i class="fa-solid fa-book"></i> 참고문헌</h2>
+    <ol>
+      <li>Ferrer-Chavez, R. et al. Imaging exoplanets below the telescope stability limit. <em>Nature</em> (2026). <a href="https://doi.org/10.1038/s41586-026-11213-z">doi:10.1038/s41586-026-11213-z</a></li>
+      <li>Li, Y. et al. Beating the break-even point with autonomous quantum error correction. <em>Nature Physics</em> (2026). <a href="https://doi.org/10.1038/s41567-026-03486-y">doi:10.1038/s41567-026-03486-y</a></li>
+      <li>Mizoguchi, T. et al. In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering. <em>Nature</em> (2026). <a href="https://doi.org/10.1038/s41586-026-11233-9">doi:10.1038/s41586-026-11233-9</a></li>
+    </ol>
+    <p>설명은 각 논문의 초록을 바탕으로 쉽게 풀어 쓴 것입니다. 정확한 내용은 원문을 확인하세요.</p>
+  </section>
+</main>
+
+<footer><i class="fa-solid fa-flask"></i> 과학 논문 브리핑 · 2026년 12월 작성</footer>
+</body>
+</html>
